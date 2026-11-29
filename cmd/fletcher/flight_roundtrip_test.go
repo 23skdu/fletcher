@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-fletcher/internal/client"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings"
+	"github.com/23skdu/fletcher/internal/client"
+	"github.com/23skdu/fletcher/internal/embeddings"
 )
 
 func TestFlightRoundTripIntegration(t *testing.T) {

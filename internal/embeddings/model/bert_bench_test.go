@@ -3,7 +3,7 @@ package model
 import (
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 func BenchmarkBertModel_Forward_CPU(b *testing.B) {

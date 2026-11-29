@@ -60,13 +60,13 @@ Test CUDA backend on remote Linux machine:
 ssh ancalagon
 
 # Compile CUDA backend
-cd ~/REPOS/longbow-fletcher/internal/device
+cd ~/REPOS/fletcher/internal/device
 nvcc -c cuda_backend.cu -o cuda_backend.o -arch=sm_86
 nvcc -shared -o libcuda_fletcher.so cuda_backend.o -L/usr/local/cuda/lib64 -lcublas -lcudart -lcuda
 
 # Run tests
-cd ~/REPOS/longbow-fletcher
-LD_LIBRARY_PATH=~/REPOS/longbow-fletcher/internal/device:$LD_LIBRARY_PATH \
+cd ~/REPOS/fletcher
+LD_LIBRARY_PATH=~/REPOS/fletcher/internal/device:$LD_LIBRARY_PATH \
   CGO_ENABLED=1 go test -tags cuda -run TestEmbedding ./...
 ```
 

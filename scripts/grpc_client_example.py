@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Example Python client for longbow-fletcher embedding server.
+Example Python client for fletcher embedding server.
 
 Usage:
     # Single text via command line

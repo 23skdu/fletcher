@@ -13,7 +13,7 @@ echo "Building verifier..."
 # Need to use go run because it's a script in main package but inside scripts dir, 
 # relying on internal packages. 
 # "go run scripts/verify_flight.go" might fail if it can't find internal modules from there?
-# Actually, since it imports github.com/23skdu/longbow-fletcher/internal/client, it should work if run from root.
+# Actually, since it imports github.com/23skdu/fletcher/internal/client, it should work if run from root.
 
 # Start Server
 echo "Starting Fletcher Server..."

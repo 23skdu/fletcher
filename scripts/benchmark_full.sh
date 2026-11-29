@@ -2,7 +2,7 @@
 # Full benchmark for embedding engines with larger batches
 
 set -e
-cd /home/rsd/REPOS/longbow-fletcher
+cd /home/rsd/REPOS/fletcher
 
 echo "=== Full Embedding Benchmark ==="
 echo ""

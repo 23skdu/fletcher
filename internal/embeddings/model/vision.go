@@ -1,7 +1,7 @@
 package model
 
 import (
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 type VisionConfig struct {

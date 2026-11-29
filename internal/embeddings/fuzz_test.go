@@ -6,7 +6,7 @@ import (
 	"math/rand"
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 func isNaNOrInf(f float32) bool {

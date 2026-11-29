@@ -30,8 +30,8 @@ import (
 	"golang.org/x/sync/semaphore"
 	"golang.org/x/time/rate"
 
-	"github.com/23skdu/longbow-fletcher/internal/client"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings"
+	"github.com/23skdu/fletcher/internal/client"
+	"github.com/23skdu/fletcher/internal/embeddings"
 )
 
 func handlePprofIndex(w http.ResponseWriter, r *http.Request) {

@@ -1,4 +1,4 @@
-module github.com/23skdu/longbow-fletcher
+module github.com/23skdu/fletcher
 
 go 1.27.4
 

@@ -5,7 +5,7 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/embeddings/model"
+	"github.com/23skdu/fletcher/internal/embeddings/model"
 )
 
 func TestLoader_LoadFromRawBinary(t *testing.T) {

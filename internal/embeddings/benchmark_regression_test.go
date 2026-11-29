@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 func BenchmarkRegression_Dimensions(b *testing.B) {

@@ -7,8 +7,8 @@
 The easiest way to run Fletcher is via Docker, ensuring all dependencies are met.
 
 ```bash
-docker build -t longbow-fletcher .
-docker run --rm longbow-fletcher --help
+docker build -t fletcher .
+docker run --rm fletcher --help
 ```
 
 ### Option 2: Build from Source
@@ -17,8 +17,8 @@ For native performance, especially on macOS with Metal support:
 
 ```bash
 # Clone
-git clone https://github.com/23skdu/longbow-fletcher.git
-cd longbow-fletcher
+git clone https://github.com/23skdu/fletcher.git
+cd fletcher
 
 # Build (CGO enabled by default for optimizations)
 go build -o bin/fletcher ./cmd/fletcher

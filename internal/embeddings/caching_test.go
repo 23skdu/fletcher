@@ -5,10 +5,10 @@ import (
 	"os"
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/cache"
-	"github.com/23skdu/longbow-fletcher/internal/device"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings/model"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings/tokenizer"
+	"github.com/23skdu/fletcher/internal/cache"
+	"github.com/23skdu/fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/embeddings/model"
+	"github.com/23skdu/fletcher/internal/embeddings/tokenizer"
 	"github.com/prometheus/client_golang/prometheus"
 	dto "github.com/prometheus/client_model/go"
 )

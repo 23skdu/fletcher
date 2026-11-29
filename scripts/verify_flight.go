@@ -8,7 +8,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/23skdu/longbow-fletcher/internal/client"
+	"github.com/23skdu/fletcher/internal/client"
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
 )

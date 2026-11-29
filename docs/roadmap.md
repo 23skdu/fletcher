@@ -806,7 +806,7 @@ Integration is complete when:
 
 
 
-- **Subtask**: Create a Python SDK (`pip install longbow-fletcher`).
+- **Subtask**: Create a Python SDK (`pip install fletcher`).
 
 
 
@@ -1802,7 +1802,7 @@ ssh ancalagon
 
 
 
-cd ~/REPOS/longbow-fletcher
+cd ~/REPOS/fletcher
 
 
 
@@ -2278,7 +2278,7 @@ ssh ancalagon "hostname"
 
 
 
-ssh ancalagon "cd ~/REPOS/longbow-fletcher && pwd"
+ssh ancalagon "cd ~/REPOS/fletcher && pwd"
 
 
 
@@ -2290,7 +2290,7 @@ ssh ancalagon "cd ~/REPOS/longbow-fletcher && pwd"
 
 
 
-ssh ancalagon "cd ~/REPOS/longbow-fletcher && CGO_ENABLED=1 go build -tags cuda -o bin/fletcher ./cmd/fletcher"
+ssh ancalagon "cd ~/REPOS/fletcher && CGO_ENABLED=1 go build -tags cuda -o bin/fletcher ./cmd/fletcher"
 
 
 
@@ -2302,7 +2302,7 @@ ssh ancalagon "cd ~/REPOS/longbow-fletcher && CGO_ENABLED=1 go build -tags cuda 
 
 
 
-ssh ancalagon "cd ~/REPOS/longbow-fletcher && CGO_ENABLED=1 go test -tags cuda ./internal/device/..."
+ssh ancalagon "cd ~/REPOS/fletcher && CGO_ENABLED=1 go test -tags cuda ./internal/device/..."
 
 
 

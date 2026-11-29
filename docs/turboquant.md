@@ -2,7 +2,7 @@
 
 ## Overview
 
-TurboQuant is an advanced quantization algorithm developed by Google Research that achieves up to 6x memory reduction with zero accuracy loss. This implementation brings TurboQuant, PolarQuant, and QJL (Quantized Johnson-Lindenstrauss) to longbow-fletcher.
+TurboQuant is an advanced quantization algorithm developed by Google Research that achieves up to 6x memory reduction with zero accuracy loss. This implementation brings TurboQuant, PolarQuant, and QJL (Quantized Johnson-Lindenstrauss) to fletcher.
 
 ## Algorithm Components
 
@@ -32,7 +32,7 @@ Uses mathematical projection to:
 ### Basic Quantization
 
 ```go
-import "github.com/23skdu/longbow-fletcher/internal/device"
+import "github.com/23skdu/fletcher/internal/device"
 
 // Create data
 data := make([]float32, 1024)

@@ -213,7 +213,7 @@ go tool pprof cpu.pprof
 ## Project Structure
 
 ```
-longbow-fletcher/
+fletcher/
 ├── cmd/fletcher/          # CLI entry point
 ├── internal/
 │   ├── embeddings/        # Embedding engine core

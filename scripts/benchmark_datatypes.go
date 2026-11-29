@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 var (

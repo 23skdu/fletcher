@@ -15,8 +15,8 @@ import (
 	"github.com/apache/arrow-go/v18/arrow/ipc"
 	"github.com/apache/arrow-go/v18/arrow/memory"
 
-	"github.com/23skdu/longbow-fletcher/internal/client"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings"
+	"github.com/23skdu/fletcher/internal/client"
+	"github.com/23skdu/fletcher/internal/embeddings"
 	"github.com/rs/zerolog"
 	"github.com/rs/zerolog/log"
 

@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/23skdu/longbow-fletcher/internal/client"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings"
+	"github.com/23skdu/fletcher/internal/client"
+	"github.com/23skdu/fletcher/internal/embeddings"
 	"github.com/apache/arrow-go/v18/arrow"
 	"github.com/apache/arrow-go/v18/arrow/array"
 	"github.com/fxamacker/cbor/v2"

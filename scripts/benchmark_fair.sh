@@ -2,7 +2,7 @@
 # Fair benchmark - Fletcher vs Ollama
 
 set -e
-cd /home/rsd/REPOS/longbow-fletcher
+cd /home/rsd/REPOS/fletcher
 
 echo "=== Fair Embedding Benchmark ==="
 echo ""

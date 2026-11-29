@@ -6,7 +6,7 @@ import (
 	"sync"
 	"unsafe"
 
-	"github.com/23skdu/longbow-fletcher/internal/simd"
+	"github.com/23skdu/fletcher/internal/simd"
 	"github.com/rs/zerolog/log"
 	"gonum.org/v1/gonum/blas"
 	"gonum.org/v1/gonum/blas/blas32"

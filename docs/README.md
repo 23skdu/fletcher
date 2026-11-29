@@ -15,5 +15,5 @@ Welcome to the documentation for **Fletcher**, the high-performance embedding en
 
 ## Quick Links
 
-- [GitHub Repository](https://github.com/23skdu/longbow-fletcher)
-- [Docker Image](https://ghcr.io/23skdu/longbow-fletcher)
+- [GitHub Repository](https://github.com/23skdu/fletcher)
+- [Docker Image](https://ghcr.io/23skdu/fletcher)

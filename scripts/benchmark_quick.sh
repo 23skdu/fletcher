@@ -2,7 +2,7 @@
 # Quick benchmark for embedding engines
 
 set -e
-cd /home/rsd/REPOS/longbow-fletcher
+cd /home/rsd/REPOS/fletcher
 
 echo "=== Embedding Engine Quick Benchmark ==="
 echo ""

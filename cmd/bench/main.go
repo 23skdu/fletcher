@@ -11,7 +11,7 @@ import (
 	"sort"
 	"time"
 
-	"github.com/23skdu/longbow-fletcher/internal/embeddings"
+	"github.com/23skdu/fletcher/internal/embeddings"
 )
 
 type BenchResult struct {

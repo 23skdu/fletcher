@@ -5,7 +5,7 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/device"
 )
 
 type PositionEmbeddingType int

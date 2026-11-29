@@ -34,7 +34,7 @@ echo "---"
 # Build fletcher if needed
 if [ ! -f "./fletcher" ]; then
     echo "Building fletcher..."
-    cd /home/rsd/REPOS/longbow-fletcher
+    cd /home/rsd/REPOS/fletcher
     go build -o fletcher ./cmd/fletcher 2>/dev/null || true
     cd scripts
 fi

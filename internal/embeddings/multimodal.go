@@ -7,8 +7,8 @@ import (
 	"image"
 	"image/color"
 
-	"github.com/23skdu/longbow-fletcher/internal/device"
-	"github.com/23skdu/longbow-fletcher/internal/embeddings/model"
+	"github.com/23skdu/fletcher/internal/device"
+	"github.com/23skdu/fletcher/internal/embeddings/model"
 )
 
 type InputType int
