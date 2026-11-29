@@ -238,5 +238,5 @@ If you find this project useful, please consider [sponsoring](SUPPORT.md) to sup
 ## Related Projects
 
 - **[Longbow](https://github.com/23skdu/longbow)** - Distributed vector database
-- **[Longbow-Archer](https://github.com/23skdu/longbow-archer)** - HNSW index implementation
-- **[Longbow-Quarrel](https://github.com/23skdu/longbow-quarrel)** - LLM inference engine with Metal backend
+- **[Archer](https://github.com/23skdu/archer)** - HNSW index implementation
+- **[Quarrel](https://github.com/23skdu/quarrel)** - LLM inference engine with Metal backend
