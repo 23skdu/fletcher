@@ -1,5 +1,5 @@
 cbor2>=6.3.0
-httpx>=0.28.1
+httpx>=0.29.0
 numpy>=2.5.5
 pyarrow>=26.0.1
 requests>=2.34.2
