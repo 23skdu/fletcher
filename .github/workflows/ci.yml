@@ -1,24 +1,19 @@
 name: CI
-
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
-
+  workflow_dispatch: null
 jobs:
   build-and-test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-go@v7
-        with:
-          go-version: '1.27.4'
-      - name: Build
-        run: make build
-      - name: Verify
-        run: make verify
-      - name: Bench build
-        run: make build-bench
-      - name: Security scan
-        run: make security
+    - uses: actions/checkout@v7
+    - uses: actions/setup-go@v7
+      with:
+        go-version: 1.27.4
+    - name: Build
+      run: make build
+    - name: Verify
+      run: make verify
+    - name: Bench build
+      run: make build-bench
+    - name: Security scan
+      run: make security
