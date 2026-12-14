@@ -1,5 +1,8 @@
 # Fletcher Integration Roadmap (Longbow v0.2.5+)
 
+This project is released under the [Unlicense](https://unlicense.org).
+
+
 
 
 
