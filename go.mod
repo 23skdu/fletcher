@@ -16,7 +16,7 @@ require (
 	golang.org/x/sync v0.25.0
 	golang.org/x/text v0.45.0
 	golang.org/x/time v0.16.0
-	gonum.org/v1/gonum v0.17.0
+	gonum.org/v1/gonum v0.18.0
 	google.golang.org/grpc v1.85.1
 )
 
